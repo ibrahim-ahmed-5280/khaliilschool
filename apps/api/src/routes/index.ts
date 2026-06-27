@@ -1,0 +1,23 @@
+import { Router } from 'express';
+import { healthRouter } from './health.js';
+import { authRouter } from './auth.js';
+import { tenantsRouter } from './tenants.js';
+import { branchesRouter } from './branches.js';
+import { admissionsRouter } from './admissions.js';
+import { examsRouter } from './exams.js';
+import { financeRouter } from './finance.js';
+import { platformRouter } from './platform.js';
+import { academicsRouter } from './academics.js';
+import { timetableRouter } from './timetable.js';
+
+export const router = Router();
+router.use('/health', healthRouter);
+router.use('/auth', authRouter);
+router.use('/tenants', tenantsRouter);
+router.use('/branches', branchesRouter);
+router.use('/admissions', admissionsRouter);
+router.use('/exams', examsRouter);
+router.use('/finance', financeRouter);
+router.use('/platform', platformRouter);
+router.use('/academics', academicsRouter);
+router.use('/timetable', timetableRouter);
